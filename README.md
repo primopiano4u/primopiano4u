@@ -24,6 +24,8 @@ Hallelujah: https://www.sheetmusicdirect.com/en-US/se/ID_No/1779662/Product.aspx
 
 Ave Maria: https://www.sheetmusicdirect.com/se/ID_No/1877725/Product.aspx
 
+O Come All Ye Faithful: https://www.sheetmusicdirect.com/se/ID_No/2318964/Product.aspx
+
 Books 
 
 Easy Back To Basics Piano Music Book (paperback edition): https://www.amazon.ca/dp/B09WLZJ94Z
